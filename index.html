@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Assistência - Serviços</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Tech Assistência</h1>
+        <p>Soluções rápidas e coloridas para o seu computador ou notebook</p>
+    </header>
+
+    <main class="container">
+        <h2>Nossos Serviços</h2>
+
+        <div class="cards-lista">
+            <!-- Card 1 -->
+            <div class="card card-azul">
+                <img src="img/formatacao.svg" alt="Ícone Formatação e Sistema">
+                <div class="card-conteudo">
+                    <h3>Formatação e Sistema</h3>
+                    <p>Instalação limpa do Windows ou Linux, atualização de drivers e programas básicos.</p>
+                    <span class="preco">R$ 80,00</span>
+                    <button class="btn-azul" onclick="solicitarServico('Formatação e Sistema')">Solicitar</button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card card-laranja">
+                <img src="img/limpeza.svg" alt="Ícone Limpeza Interna">
+                <div class="card-conteudo">
+                    <h3>Limpeza Interna</h3>
+                    <p>Remoção completa de poeira e troca da pasta térmica para evitar superaquecimento.</p>
+                    <span class="preco">R$ 60,00</span>
+                    <button class="btn-laranja" onclick="solicitarServico('Limpeza Interna')">Solicitar</button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card card-verde">
+                <img src="img/upgrade.svg" alt="Ícone Upgrade de Peças">
+                <div class="card-conteudo">
+                    <h3>Upgrade de Peças</h3>
+                    <p>Instalação de memória RAM e SSD para deixar o seu computador muito mais rápido.</p>
+                    <span class="preco">R$ 50,00</span>
+                    <button class="btn-verde" onclick="solicitarServico('Upgrade de Peças')">Solicitar</button>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card card-roxo">
+                <img src="img/backup.svg" alt="Ícone Backup de Arquivos">
+                <div class="card-conteudo">
+                    <h3>Backup de Arquivos</h3>
+                    <p>Salvamento e recuperação de fotos, documentos e arquivos importantes com segurança.</p>
+                    <span class="preco">R$ 70,00</span>
+                    <button class="btn-roxo" onclick="solicitarServico('Backup de Arquivos')">Solicitar</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desenvolvido para a disciplina de Front-End - 2026</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
